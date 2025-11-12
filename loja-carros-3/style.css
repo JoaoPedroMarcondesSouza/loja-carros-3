@@ -1,0 +1,84 @@
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f2f2f2;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+
+h1 {
+margin-top: 20px;
+font-size: 32px;
+color: #111;
+}
+
+.logo {
+width: 120px;
+height: auto;
+margin: 10px 0 30px 0;
+}
+
+.carros {
+display: grid;
+grid-template-columns: repeat(2, 1fr); 
+gap: 30px;
+justify-content: center;
+padding: 20px 60px;
+}
+
+.carro {
+background-color: #111;
+color: #febe01;
+border: 3px solid #000; 
+border-radius: 6px;
+overflow: hidden;
+box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.carro:hover {
+transform: translateY(-4px);
+box-shadow: 0 0 14px rgba(0, 0, 0, 0.4);
+}
+
+.carro-img {
+width: 50%;
+height: 200px;
+object-fit: cover;
+}
+
+.carro-info {
+padding: 15px;
+text-align: left;
+}
+
+.carro-info h2 {
+margin: 0 0 8px;
+color: #fff;
+font-size: 18px;
+}
+
+.carro-info span {
+color: #febe01;
+}
+
+.carro-info p {
+margin: 4px 0;
+color: #ccc;
+font-size: 14px;
+}
+
+button {
+background-color: #febe01;
+border: none;
+padding: 8px 14px;
+border-radius: 4px;
+color: #111;
+font-weight: bold;
+cursor: pointer;
+margin-top: 10px;
+}
+
+button:hover {
+background-color: #ffd84d;
+}
